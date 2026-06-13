@@ -26,5 +26,8 @@
     // in the dev docker container. You can remove / comment out these
     // two lines if you prefer to sync code changes manually.
     "workspaceMount": "source=${localWorkspaceFolder},target=/sgl-workspace/sglang,type=bind",
-    "workspaceFolder": "/sgl-workspace/sglang"
+    "workspaceFolder": "/sgl-workspace/sglang",
+    // A boolean property (defaults to true on Linux) that tells the tool 
+    // to automatically update the container user's UID and GID to match the user on your host machine
+    "updateRemoteUserUID": true
 }
