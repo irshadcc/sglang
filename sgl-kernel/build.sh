@@ -7,7 +7,10 @@ export TORCH_CUDA_ARCH_LIST="12.0"
 export MAX_JOBS=1
 export CMAKE_BUILD_PARALLEL_LEVEL=1
 export NVCC_THREADS=2
+# Add compile commands json for IDEs
+export CMAKE_ARGS="-DCMAKE_EXPORT_COMPILE_COMMANDS=ON"
 # python -m pip install "scikit-build-core>=0.10"
+
 
 
 
